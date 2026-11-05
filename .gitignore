@@ -13,6 +13,9 @@ coverage
 .vercel
 .turbo
 
+# Local sample datasets
+/sampla-data/
+
 # local environment
 .env*
 !.env.example
